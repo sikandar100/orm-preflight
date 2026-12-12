@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       '@babel/parser':
-        specifier: 7.29.9
-        version: 7.29.9
+        specifier: 7.29.18
+        version: 7.29.18
       jiti:
         specifier: 2.7.0
         version: 2.7.0
@@ -186,8 +186,8 @@ importers:
         specifier: 0.18.5
         version: 0.18.5
       '@babel/types':
-        specifier: 7.29.8
-        version: 7.29.8
+        specifier: 7.29.18
+        version: 7.29.18
       '@changesets/changelog-github':
         specifier: 1.0.1
         version: 1.0.1
@@ -364,18 +364,35 @@ packages:
     resolution: {integrity: sha512-Aup7aUOfpbAUg2ROOJN6Iw5f9DMBlzu0mIkm/malLQFN/YQgO48wCj0Kxa3sEHJvPVFg7siR+qRInwXd2qhQKw==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/helper-string-parser@7.29.17':
+    resolution: {integrity: sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==}
+    engines: {node: '>=6.9.0'}
+
   '@babel/helper-string-parser@7.29.7':
     resolution: {integrity: sha512-Pb5ijPrZ89GDH8223L4UP8i6QApWxs04RbPQJTeWDV0/keR2E36MeKnyr6LYmUUvqRRI+Iv87SuF1W6ErINzYw==}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/helper-validator-identifier@7.29.17':
+    resolution: {integrity: sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==}
     engines: {node: '>=6.9.0'}
 
   '@babel/helper-validator-identifier@7.29.7':
     resolution: {integrity: sha512-qehxGkRj55h/ff8EMaJ+cYhyaKlHIxqYDn682wQD7RNp9UujOQsHog2uS0r2vzr4pW+sXf90NeeayjcNaX3fFg==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/parser@7.29.18':
+    resolution: {integrity: sha512-4FReFlhYgNWMP0TtJaRKdaaARKakI6Gy6j47eOX5fEqVDO3UyftaxM9vHWvGLgWcX88sYJ8w+3ofHuBTrrpXDA==}
+    engines: {node: '>=6.0.0'}
+    hasBin: true
+
   '@babel/parser@7.29.9':
     resolution: {integrity: sha512-CjXrNHTnvqBVqHgdBysY3vk2T8tpJHb5/RMeHJBTyVa9xgugCB0CJTx/3oO8RV2QRQP391RWpB7D6hLjm8V9uA==}
     engines: {node: '>=6.0.0'}
     hasBin: true
+
+  '@babel/types@7.29.18':
+    resolution: {integrity: sha512-mE7CnaDw8d6YZeACu9N6OVAI/XJ0G4QmWGBfQ0jC+1UOvZheAwPeygLhDZ1sCce9lR4q/NuCfa4r6Jqs86Mgcg==}
+    engines: {node: '>=6.9.0'}
 
   '@babel/types@7.29.8':
     resolution: {integrity: sha512-Vj1jF3cPfxg7OAfoI7QnVKLoILlm2JF9pnVHrX8qx7AHMiYWT+NDAA7jChlNgRS4WTLc/fD1lXLmPixluj+3Gg==}
@@ -3224,13 +3241,26 @@ snapshots:
       js-tokens: 4.0.0
       picocolors: 1.1.1
 
+  '@babel/helper-string-parser@7.29.17': {}
+
   '@babel/helper-string-parser@7.29.7': {}
 
+  '@babel/helper-validator-identifier@7.29.17': {}
+
   '@babel/helper-validator-identifier@7.29.7': {}
+
+  '@babel/parser@7.29.18':
+    dependencies:
+      '@babel/types': 7.29.18
 
   '@babel/parser@7.29.9':
     dependencies:
       '@babel/types': 7.29.8
+
+  '@babel/types@7.29.18':
+    dependencies:
+      '@babel/helper-string-parser': 7.29.17
+      '@babel/helper-validator-identifier': 7.29.17
 
   '@babel/types@7.29.8':
     dependencies:
@@ -5001,8 +5031,8 @@ snapshots:
 
   magicast@0.5.5:
     dependencies:
-      '@babel/parser': 7.29.9
-      '@babel/types': 7.29.8
+      '@babel/parser': 7.29.18
+      '@babel/types': 7.29.18
       source-map-js: 1.2.1
 
   mark.js@8.11.1: {}
